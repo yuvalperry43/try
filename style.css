@@ -155,6 +155,8 @@ a:hover { text-decoration: underline; }
 }
 
 @media (max-width: 900px) {
+  h2 { scroll-margin-top: 62px; }
+
   /* Top bar */
   .mobile-header {
     display: flex;
@@ -331,6 +333,7 @@ h1 {
 }
 
 h2 {
+  scroll-margin-top: 1rem;
   font-size: 1.2rem;
   font-weight: 600;
   margin: 2rem 0 0.75rem;
